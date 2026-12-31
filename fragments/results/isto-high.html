@@ -1,0 +1,25 @@
+<div class="result">
+  <svg class="result__seal" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-seal"/></svg>
+  <p class="kicker">Тест III · Истощение</p>
+  <h2 id="dialog-title">Вы <em>на пределе.</em></h2>
+
+  <div class="result__meter">
+    <div class="meter" role="img" aria-label="Уровень истощения: 3 из 3">
+      <span class="is-on"></span><span class="is-on"></span><span class="is-on"></span>
+    </div>
+    <span class="result__meter-text">Истощение ощущается сильно</span>
+  </div>
+
+  <p class="result__lead">Похоже, вы давно живёте в режиме «надо» и почти не бываете в режиме «хочу». Восстановление начинается с разрешения не быть удобным для всех.</p>
+  <p class="result__note">Бесплатное очищение — это пауза, а не лечение. Если тяжесть не проходит, пожалуйста, обратитесь к врачу или психологу.</p>
+
+  <div class="result__actions">
+    <button class="btn btn--primary" type="button" hx-get="fragments/ritual/ritual-1.html" hx-target="#test-stage" hx-swap="innerHTML" hx-disabled-elt="this">
+      Пройти бесплатное очищение
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </button>
+    <button class="btn btn--ghost" type="button" hx-get="fragments/tests/isto.html" hx-target="#test-stage" hx-swap="innerHTML" hx-disabled-elt="this">Пройти заново</button>
+  </div>
+
+  <p class="quiz__privacy">Ответы остались в вашем браузере. Это не диагноз и не медицинская рекомендация.</p>
+</div>
