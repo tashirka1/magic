@@ -2,7 +2,7 @@
   "name": "rishat-al-sharaf",
   "version": "1.0.0",
   "private": true,
-  "description": "Мистический сайт энергопрактики Ришата Аль-Шарафа: тесты и бесплатное очищение.",
+  "description": "Мистический сайт энергопрактики Ташира Аль-Шарафа: тесты и бесплатное очищение.",
   "scripts": {
     "start": "python3 -m http.server 4173",
     "serve": "python3 -m http.server 4173"
